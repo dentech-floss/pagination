@@ -18,7 +18,7 @@ Do also check out the [dentech-floss/orm](https://github.com/dentech-floss/orm) 
 ## Install
 
 ```
-go get github.com/dentech-floss/pagination@v0.1.0
+go get github.com/dentech-floss/pagination@v0.3.2
 ```
 
 ## Usage
